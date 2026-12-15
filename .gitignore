@@ -1,0 +1,25 @@
+# Local backups, trials, and scratch folders
+Project Backups/
+SafeLock-checks/
+SafeLock_Codex_Pack/
+SafeLock90-Trial.*
+*.zip
+*.workspace
+
+# MPLAB X build outputs and machine-specific files
+FINAL-MP-PROJECT.X/build/
+FINAL-MP-PROJECT.X/nbproject/private/
+FINAL-MP-PROJECT.X/nbproject/Makefile-*
+
+# Ignore intermediate dist files, but keep the ready-to-flash production HEX
+FINAL-MP-PROJECT.X/dist/*
+!FINAL-MP-PROJECT.X/dist/default/
+FINAL-MP-PROJECT.X/dist/default/*
+!FINAL-MP-PROJECT.X/dist/default/production/
+FINAL-MP-PROJECT.X/dist/default/production/*
+!FINAL-MP-PROJECT.X/dist/default/production/FINAL-MP-PROJECT.X.production.hex
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.exe
