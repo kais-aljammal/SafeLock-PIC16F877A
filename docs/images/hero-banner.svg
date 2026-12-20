@@ -1,50 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SafeLock — PIC16F877A Digital Safe Lock">
-  <rect width="1200" height="420" fill="#0a0a0a"/>
-  <g transform="translate(60,52)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#8e8e93">
-    <line x1="0" y1="-10" x2="22" y2="-10" stroke="#f5efe0" stroke-width="0.7"/>
-    <line x1="0" y1="-10" x2="0" y2="12" stroke="#f5efe0" stroke-width="0.7"/>
-    <text x="32" y="-6">EMBEDDED C  ·  MPLAB XC8  ·  PROTEUS 8</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="SafeLock PIC16F877A Digital Safe Lock Firmware">
+  <defs>
+    <radialGradient id="sl-glow" cx="72%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0A2E1F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sl-lcd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E3B20"/>
+      <stop offset="100%" stop-color="#082413"/>
+    </linearGradient>
+    <pattern id="sl-pcb" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#19593E" stroke-opacity="0.35" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="439" rx="20" fill="#0A2E1F" stroke="#D4A359" stroke-opacity="0.7" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="438" rx="20" fill="url(#sl-pcb)"/>
+  <rect x="1" y="1" width="1198" height="438" rx="20" fill="url(#sl-glow)"/>
+
+  <!-- Decorative PCB copper traces + vias -->
+  <g stroke="#D4A359" stroke-opacity="0.32" stroke-width="2" fill="none">
+    <path d="M 60 398 L 140 398 L 154 384 L 580 384"/>
+    <path d="M 60 412 L 540 412 L 560 398 L 620 398"/>
+    <path d="M 850 100 L 790 100 L 760 130 L 620 130"/>
+    <path d="M 850 230 L 770 230 L 740 260 L 620 260"/>
+    <path d="M 1110 164 L 1160 164 L 1160 360 L 1060 360"/>
   </g>
-  <g transform="translate(1140,52)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#f5efe0" text-anchor="end">
-    <line x1="0" y1="-10" x2="-22" y2="-10" stroke="#f5efe0" stroke-width="0.7"/>
-    <line x1="0" y1="-10" x2="0" y2="12" stroke="#f5efe0" stroke-width="0.7"/>
-    <text x="-32" y="-6">N° MMXXVI / 007</text>
+  <g fill="#0A2E1F" stroke="#D4A359" stroke-width="2">
+    <circle cx="580" cy="384" r="5"/>
+    <circle cx="620" cy="398" r="5"/>
+    <circle cx="620" cy="130" r="5"/>
+    <circle cx="620" cy="260" r="5"/>
+    <circle cx="1060" cy="360" r="5"/>
   </g>
-  <line x1="60" y1="96" x2="60" y2="324" stroke="#d62828" stroke-width="3"/>
-  <g font-family="'Bodoni Moda', 'Playfair Display', Georgia, serif" font-weight="900" fill="#f5efe0">
-    <text x="92" y="200" font-size="112" letter-spacing="-4">SafeLock</text>
-    <text x="92" y="286" font-size="60" letter-spacing="1" fill="#8e8e93">PIC16F<tspan fill="#d62828">877A</tspan></text>
+  <!-- Corner PCB mounting holes -->
+  <g fill="#051910" stroke="#D4A359" stroke-width="3">
+    <circle cx="30" cy="30" r="9"/>
+    <circle cx="1170" cy="30" r="9"/>
+    <circle cx="30" cy="410" r="9"/>
+    <circle cx="1170" cy="410" r="9"/>
   </g>
-  <!-- DIP-40 MCU schematic emblem -->
-  <g transform="translate(960,196)">
-    <g stroke="#f5efe0" stroke-width="2">
-      <line x1="-88" y1="-54" x2="-66" y2="-54"/><line x1="-88" y1="-32" x2="-66" y2="-32"/>
-      <line x1="-88" y1="-10" x2="-66" y2="-10"/><line x1="-88" y1="12" x2="-66" y2="12"/>
-      <line x1="-88" y1="34" x2="-66" y2="34"/><line x1="-88" y1="56" x2="-66" y2="56"/>
-      <line x1="66" y1="-54" x2="88" y2="-54"/><line x1="66" y1="-32" x2="88" y2="-32"/>
-      <line x1="66" y1="-10" x2="88" y2="-10"/><line x1="66" y1="12" x2="88" y2="12"/>
-      <line x1="66" y1="34" x2="88" y2="34"/><line x1="66" y1="56" x2="88" y2="56"/>
+
+  <!-- Silkscreen header -->
+  <text x="64" y="48" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#D4A359" letter-spacing="0.12em">REV 1.0  ·  PCB-SL877A  ·  MICROCHIP PIC16F877A</text>
+  <text x="1136" y="48" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" fill="#A7F3D0">MPLAB XC8 v4.00 (-O2)  ·  PROTEUS 8</text>
+
+  <!-- Left Title Block -->
+  <g transform="translate(64, 126)">
+    <text x="0" y="0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="13" font-weight="700" fill="#4ADE80">EMBEDDED C FIRMWARE · BARE METAL</text>
+    <text x="0" y="64" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="60" font-weight="900" fill="#F1F5F9" letter-spacing="-0.03em">SafeLock</text>
+    <text x="0" y="102" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="22" font-weight="700" fill="#D4A359">PIC16F877A</text>
+    <text x="0" y="146" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="17" fill="#CBD5E1">Non-blocking digital safe lock with CRC-8</text>
+    <text x="0" y="170" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="17" fill="#CBD5E1">EEPROM journal, hardware PWM &amp; RB0/INT recovery.</text>
+
+    <!-- Spec bar -->
+    <g transform="translate(0, 206)">
+      <rect x="0" y="0" width="112" height="36" rx="6" fill="#072216" stroke="#D4A359" stroke-opacity="0.7" stroke-width="1"/>
+      <text x="56" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="9" fill="#94A3B8">CLOCK</text>
+      <text x="56" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#F1F5F9">4 MHz XT</text>
+
+      <rect x="122" y="0" width="112" height="36" rx="6" fill="#072216" stroke="#D4A359" stroke-opacity="0.7" stroke-width="1"/>
+      <text x="178" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="9" fill="#94A3B8">FLASH</text>
+      <text x="178" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#4ADE80">47.1%</text>
+
+      <rect x="244" y="0" width="112" height="36" rx="6" fill="#072216" stroke="#D4A359" stroke-opacity="0.7" stroke-width="1"/>
+      <text x="300" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="9" fill="#94A3B8">RAM</text>
+      <text x="300" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#4ADE80">49.5%</text>
+
+      <rect x="366" y="0" width="130" height="36" rx="6" fill="#072216" stroke="#D4A359" stroke-opacity="0.7" stroke-width="1"/>
+      <text x="431" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="9" fill="#94A3B8">EEPROM</text>
+      <text x="431" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#D4A359">2-SLOT CRC-8</text>
     </g>
-    <rect x="-66" y="-82" width="132" height="164" rx="6" fill="#111114" stroke="#f5efe0" stroke-width="2"/>
-    <path d="M -14 -82 A 14 14 0 0 0 14 -82" fill="none" stroke="#d62828" stroke-width="2"/>
-    <rect x="-20" y="-12" width="40" height="32" rx="4" fill="#d62828"/>
-    <path d="M -11 -12 v -12 a 11 11 0 0 1 22 0 v 12" fill="none" stroke="#f5efe0" stroke-width="3.5"/>
-    <circle cx="0" cy="4" r="3.5" fill="#0a0a0a"/>
-    <circle r="110" fill="none" stroke="#d62828" stroke-width="1" stroke-dasharray="2 5" opacity="0.65">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
-    </circle>
   </g>
-  <line x1="92" y1="308" x2="828" y2="308" stroke="#2a2a2f" stroke-width="0.8"/>
-  <text x="828" y="324" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" fill="#8e8e93" letter-spacing="3">— CRC-8 EEPROM · RB0/INT RECOVERY · 4 MHZ XT</text>
-  <line x1="60" y1="360" x2="1140" y2="360" stroke="#2a2a2f" stroke-width="0.7"/>
-  <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#8e8e93">
-    <text x="60" y="382">FLASH 47.1%  /  RAM 49.5%  /  READY-TO-FLASH HEX</text>
-    <text x="1140" y="382" text-anchor="end" fill="#d62828">FIRMWARE  &gt;</text>
+
+  <!-- Right 40-pin DIP MCU silhouette -->
+  <g>
+    <rect x="882" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="894" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="906" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="918" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="930" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="942" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="954" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="966" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="978" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="990" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1002" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1014" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1026" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1038" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1050" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1062" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1074" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1086" y="94" width="6" height="16" rx="1.5" fill="#D4A359"/>
+    <rect x="882" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="894" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="906" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="918" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="930" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="942" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="954" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="966" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="978" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="990" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1002" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1014" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1026" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1038" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1050" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1062" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1074" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/><rect x="1086" y="220" width="6" height="16" rx="1.5" fill="#D4A359"/>
+    <rect x="866" y="110" width="244" height="110" rx="10" fill="#14171A" stroke="#3F4752" stroke-width="1.5"/>
+    <path d="M 866 150 A 15 15 0 0 1 866 180" fill="#0A2E1F" stroke="#3F4752" stroke-width="1.2"/>
+    <circle cx="888" cy="128" r="4" fill="#64748B"/>
+    <text x="994" y="156" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="16" font-weight="800" fill="#E2E8F0" letter-spacing="0.08em">PIC16F877A</text>
+    <text x="994" y="178" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11" fill="#94A3B8">I/P · 40-PIN PDIP · 8K FLASH</text>
+    <text x="994" y="196" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="10" fill="#D4A359">RB0/INT · CCP1/2 · 256B EE</text>
   </g>
-  <g stroke="#52525a" stroke-width="0.7" fill="none">
-    <g transform="translate(28,28)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
-    <g transform="translate(1172,28)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
-    <g transform="translate(28,392)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
-    <g transform="translate(1172,392)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
+
+  <!-- Backlit 16x2 Phosphor LCD module -->
+  <g transform="translate(656, 282)">
+    <rect x="0" y="0" width="454" height="106" rx="12" fill="#1B2126" stroke="#D4A359" stroke-width="1.5"/>
+    <rect x="18" y="16" width="418" height="74" rx="6" fill="url(#sl-lcd)" stroke="#166534" stroke-width="1.5"/>
+    <text x="38" y="47" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="22" font-weight="700" fill="#4ADE80" letter-spacing="0.14em">ENTER PIN: ****</text>
+    <text x="38" y="76" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="18" font-weight="600" fill="#86EFAC" letter-spacing="0.11em">CRC-8 EEPROM OK</text>
   </g>
 </svg>
